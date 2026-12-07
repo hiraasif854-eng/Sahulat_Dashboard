@@ -14,9 +14,9 @@ st.subheader("Everyday Services Analytics Dashboard")
 
 # Load datasets
 try:
-    bookings = pd.read_csv("Cleaned_data/bookings_cleaned.csv")
-    customers = pd.read_csv("Cleaned_data/customers_cleaned.csv")
-    payments = pd.read_csv("Cleaned_data/payments_cleaned.csv")
+    bookings = pd.read_csv("bookings_cleaned.csv")
+    customers = pd.read_csv("customers_cleaned.csv")
+    payments = pd.read_csv("payments_cleaned.csv")
 
 except FileNotFoundError as e:
     st.error(f"CSV file missing: {e}")
